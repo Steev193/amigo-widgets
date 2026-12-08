@@ -2,7 +2,7 @@
 
 **English** · [Русский](README.ru.md)
 
-Add Daily Rewards or Reviews to a website with a script tag and an HTML element. Both widgets load from digitalamigo.pro and work without a build step. The gallery shows the widgets in Russian. The snippets below use the English interface. [Open the live widget gallery](https://steev193.github.io/amigo-widgets/)
+Add Daily Rewards or Reviews to a website with a script tag and an HTML element. Both widgets load from digitalamigo.pro and work without a build step. [Open the live widget gallery](https://steev193.github.io/amigo-widgets/)
 
 ## Grok API integration
 
@@ -16,7 +16,7 @@ In Amigo’s Rewards Center, Grok also selects a personal quest from the player�
 
 Visitors can see seven days of rewards, claim the available one, and check when the next one unlocks. The snippet below uses Amigo’s shared public sandbox. [Try a sandbox claim](https://steev193.github.io/amigo-widgets/examples/daily-rewards.html) · [Full HTML example](examples/daily-rewards.html)
 
-<img src="assets/daily-rewards.png" width="420" alt="Daily Rewards widget showing seven rewards and a claim button for day one">
+<img src="assets/daily-rewards.png?v=en" width="420" alt="Daily Rewards widget showing seven rewards and a claim button for day one">
 
 ```html
 <script src="https://digitalamigo.pro/widgets/daily-rewards-widget.js" defer></script>
@@ -35,7 +35,7 @@ For your own site, sign in to Amigo with email or Telegram. Open **Setup**, crea
 
 Display approved reviews for your site, including ratings and dates. The preview runs the Amigo widget with fictional reviews. [Try the reviews demo](https://steev193.github.io/amigo-widgets/demo/reviews.html) · [Sample review data](demo/review-fixture.js) · [Full HTML example](examples/reviews.html)
 
-<img src="assets/reviews.png" width="540" alt="Overall product rating and two sample review cards">
+<img src="assets/reviews.png?v=en" width="540" alt="Overall product rating and two sample review cards">
 
 ```html
 <script src="https://digitalamigo.pro/widgets/reviews-widget.js" defer></script>
