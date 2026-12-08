@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Пример отзывов · Amigo</title>
+  <link rel="stylesheet" href="../assets/gallery.css">
+  <script src="./review-fixture.js" defer></script>
+  <script src="https://digitalamigo.pro/widgets/reviews-widget.js" defer></script>
+</head>
+<body class="example">
+  <main>
+    <a href="../" class="back">← К виджетам</a>
+    <h1>Отзывы о продукте</h1>
+    <p>Это тот же компонент, который загружается на сайте клиента. Имена и отзывы ниже вымышлены.</p>
+    <amigo-reviews-widget
+      data-site-id="example-reviews"
+      data-public-key="preview-only"
+      data-locale="ru"
+      data-product-name="Демо Amigo"
+      data-api-base="https://reviews-preview.invalid"
+    ></amigo-reviews-widget>
+  </main>
+</body>
+</html>
