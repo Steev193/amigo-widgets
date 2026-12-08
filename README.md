@@ -8,7 +8,7 @@ Add Daily Rewards or Reviews to a website with a script tag and an HTML element.
 
 Amigo uses the **xAI Grok API for reward prediction** in its personalized push notification pilot. To estimate which virtual gift might interest a player, Amigo’s backend sends recent game activity, previous offers, and a list of eligible gifts to `grok-4.7` via `POST https://api.x.ai/v1/responses`. Grok selects one gift and explains its choice. The xAI key stays on the server.
 
-**A recorded example.** A synthetic player had spun the wheel six times in 30 days and had received no previous offers. Grok selected `WHEEL1`, one free wheel spin. Its explanation cited the recent spins and acknowledged that they offered little evidence about preferences for other games. [Recorded decision in this repository](examples/grok-reward-decision.json) · [Public walkthrough in English](https://digitalamigo.pro/grok/#prediction)
+**A recorded example.** A synthetic player had spun the wheel six times in 30 days and had received no previous offers. Grok selected `WHEEL1`, one free wheel spin. Its explanation cited the recent spins and acknowledged that they offered little evidence about preferences for other games. [Recorded decision in this repository](examples/grok-reward-decision.json) · [Public walkthrough in English](https://digitalamigo.pro/grok/#prediction) · [Why Amigo moved push gift recommendations from DeepSeek to Grok](https://digitalamigo.pro/blog/grok-api-personal-rewards/)
 
 In Amigo’s Rewards Center, Grok also selects a personal quest from the player’s reward history and writes its title and completion message. Players can listen to the quest with xAI narration. [Hear a recorded quest](https://digitalamigo.pro/grok/)
 
