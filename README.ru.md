@@ -20,7 +20,7 @@
 
 [Попробовать песочницу](https://steev193.github.io/amigo-widgets/examples/daily-rewards.html) · [Полный HTML](examples/daily-rewards.html)
 
-<img src="assets/daily-rewards.png?v=en" width="420" alt="Виджет Daily Rewards до получения первой тестовой награды">
+<img src="assets/daily-rewards-en.png" width="420" alt="Виджет Daily Rewards до получения первой тестовой награды">
 
 ```html
 <script src="https://digitalamigo.pro/widgets/daily-rewards-widget.js" defer></script>
@@ -41,7 +41,7 @@
 
 [Открыть демонстрацию](https://steev193.github.io/amigo-widgets/demo/reviews.html) · [Полный HTML для клиента](examples/reviews.html)
 
-<img src="assets/reviews.png?v=en" width="540" alt="Оценка продукта и две карточки из демонстрационного списка отзывов">
+<img src="assets/reviews-en.png" width="540" alt="Оценка продукта и две карточки из демонстрационного списка отзывов">
 
 ```html
 <script src="https://digitalamigo.pro/widgets/reviews-widget.js" defer></script>
